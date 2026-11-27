@@ -28,6 +28,6 @@
 
 ## 设计与资源
 
-视觉参考：https://prozhang-gr.github.io/ 。页面结构、样式及研究主题示意图针对本人经历重新实现。研究示意图用于说明主题，不是原论文实验图。
+当前视觉采用冷白背景、石墨色正文与蓝色强调，无衬线标题和等宽小标签。参考 Andrej Karpathy（https://karpathy.ai/）的内容优先组织，以及 Brittany Chiang（https://brittanychiang.com/）的文字层级和项目标签；未复制其代码或素材。页面结构、样式及研究主题示意图针对本人经历重新实现。研究示意图用于说明主题，不是原论文实验图。
 
 Fraunces 字体随站点本地提供；授权文件位于 `assets/fonts/OFL.txt`。没有外部脚本或字体 CDN 依赖。
