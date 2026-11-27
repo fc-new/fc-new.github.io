@@ -102,6 +102,14 @@ h2{font-family:var(--serif);font-size:38px;line-height:1.3;font-weight:450;lette
 .section-description{font-size:13px;color:var(--muted);margin-bottom:42px}
 .research-item{display:grid;grid-template-columns:276px 1fr;gap:38px;padding:33px 0;border-top:1px solid #dce3ed;align-items:start}
 .research-item:last-child{padding-bottom:0}
+.physical-art{background:#eaf1ff;border-color:#ceddfa}
+.physical-art>strong{color:#244c98}
+.physical-art .art-index,.physical-art .art-caption,.physical-art .schematic{color:#5275b4}
+.physical-diagram{position:absolute;left:22px;right:22px;top:64px;height:74px;display:flex;align-items:center;justify-content:space-between}
+.physical-node{position:relative;z-index:1;display:grid;place-items:center;min-height:32px;padding:4px 7px;border:1px solid #9ab4e4;border-radius:5px;background:#f8fbff;color:#45669f;font-size:8px;white-space:nowrap}
+.physical-node-core{background:#d5e4ff;border-color:#6e94d5;color:#234c99;font-weight:700}
+.physical-diagram i{height:1px;flex:1;background:#9ab4e4}
+.physical-diagram b{position:absolute;left:50%;top:-22px;transform:translateX(-50%);color:#2563eb;font-size:19px;font-weight:500}
 .paper-art{height:224px;padding:20px 23px;border-radius:6px;border:1px solid #d5e0ef;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:end;background:#e8f0fc}
 .art-index{position:absolute;top:17px;left:20px;font-size:8px;letter-spacing:2px;color:#526b91}
 .paper-art>strong{font-family:var(--serif);font-size:27px;line-height:1.05;font-weight:450;letter-spacing:-.7px;z-index:1;color:#193f80}
